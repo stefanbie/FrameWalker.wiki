@@ -1,5 +1,5 @@
 # Purpose  
-Extract detailed response times information from a web browser and save in a database
+Extract detailed response time information from a web browser and save in a database
 # Precon  
 * Install MySQL  
 * Install MySQL Workbench  
