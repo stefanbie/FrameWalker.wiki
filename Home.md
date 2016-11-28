@@ -17,7 +17,7 @@ Extract detailed response time information from a web browser and save in a data
 `from selenium import webdriver`  
 
 `driver = webdriver.Ie()`  
-`DB.init(_schemaName='framewalker', _host='127.0.0.1', _port=3306, _user='dbuser', _password='admin')`  
+`DB.init(_schemaName='framewalker', _host='127.0.0.1', _port=3306, _user='dbuser', _password='password')`  
 `Timings.init(driver, _product='SystemVerification', _release='1.1', _comment='test', _verbosity=3, _waitForLoadedTimeOut=60,_waitForLoadedInsterval=3, _resourceFilter=None, _frameFilter=None)`
 
 
